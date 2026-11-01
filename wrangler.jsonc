@@ -1,0 +1,13 @@
+// Hébergement de lyonaistudio.fr sur Cloudflare Workers : fichiers statiques du build Astro, sans code serveur.
+// Les en-têtes HTTP sont dans public/_headers. Déploiement : npm run build puis npx wrangler deploy.
+{
+  "name": "site-lyonaistudio",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true,
+  "preview_urls": false
+}
