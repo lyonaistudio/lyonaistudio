@@ -40,13 +40,14 @@ const service = serviceSchema({
   name: "Référencement local et SEO",
   serviceType: "Référencement naturel (SEO)",
   description: "Référencement local et SEO partout en France : optimisation technique du site, fiche Google Business Profile, avis clients et mots-clés adaptés à vos vrais clients.",
+  areaServed: [{ "@type": "City", name: "Lyon" }, { "@type": "Country", name: "France" }],
   path: "/services/referencement-local-seo/",
 });
 ---
 
 <BaseLayout
-  title="Référencement local et SEO : être trouvé sur Google"
-  description="Référencement local et SEO partout en France : optimisation technique du site, fiche Google Business Profile, avis clients et mots-clés adaptés à vos vrais clients."
+  title="Référencement local à Lyon et SEO : être trouvé sur Google"
+  description="Référencement local à Lyon et partout en France : site optimisé, fiche Google Business Profile, avis clients et mots-clés de vos vrais clients."
   path="/services/referencement-local-seo/"
   jsonLd={[service, schema]}
 >

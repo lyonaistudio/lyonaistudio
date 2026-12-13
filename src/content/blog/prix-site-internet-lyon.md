@@ -1,7 +1,7 @@
 ---
 title: "Prix d'un site internet à Lyon en 2026 : combien prévoir vraiment ?"
-seoTitle: "Prix d'un site internet à Lyon en 2026 : le vrai coût"
-description: "Combien coûte un site internet à Lyon en 2026 ? Achat ou abonnement, ce qui fait varier le prix, les coûts cachés à surveiller et le budget réaliste pour une TPE."
+seoTitle: "Prix d'un site internet à Lyon : tarifs réels 2026-2027"
+description: "Combien coûte un site internet à Lyon ? Achat ou abonnement, ce qui fait varier le prix, les coûts cachés et le budget réaliste pour une TPE."
 publishDate: 2026-10-14
 image: "/images/blog/cover-prix-site-lyon.webp"
 imageAlt: "Calcul du budget d'un site internet pour une petite entreprise lyonnaise"

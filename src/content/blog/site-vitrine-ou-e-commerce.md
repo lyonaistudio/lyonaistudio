@@ -1,8 +1,9 @@
 ---
 title: "Site vitrine ou site e-commerce : lequel choisir pour votre activité ?"
-seoTitle: "Site vitrine ou site e-commerce : lequel choisir ?"
-description: "Présenter votre activité ou vendre en ligne ? Les différences entre site vitrine et site e-commerce, et comment choisir selon votre activité, vos clients et votre temps."
+seoTitle: "Site vitrine ou site e-commerce (marchand) : que choisir ?"
+description: "Site vitrine, site avec devis en ligne ou site marchand : les vraies différences, ce que chacun demande au quotidien et comment choisir selon votre activité."
 publishDate: 2026-10-15
+updatedDate: 2026-12-13
 image: "/images/blog/cover-vitrine-ecommerce.webp"
 imageAlt: "Comparaison entre un site vitrine et un site e-commerce"
 ---
@@ -20,6 +21,24 @@ Il convient à la grande majorité des entreprises de services : artisans, profe
 Un site e-commerce permet au client de choisir un produit, de payer en ligne et de se faire livrer, sans échange préalable. Il ajoute un catalogue, un panier, le paiement sécurisé, la gestion des stocks, des livraisons, des retours et des factures.
 
 Il est pertinent quand vous vendez des **produits standardisés** (ou des prestations à prix fixe, comme des bons cadeaux ou des formations), que vos clients sont prêts à acheter sans vous parler, et que vous avez l'organisation pour préparer et expédier les commandes.
+
+## Site vitrine, site marchand, site e-commerce : le comparatif
+
+« Site marchand » et « site e-commerce » désignent la même chose : un site sur lequel le client achète et paie en ligne. Le vrai choix se fait donc entre un site qui **déclenche une demande** et un site qui **conclut une vente**.
+
+| | Site vitrine | Site vitrine avec devis ou réservation en ligne | Site e-commerce (marchand) |
+|---|---|---|---|
+| **Objectif** | Obtenir un appel ou un message | Recevoir une demande déjà qualifiée, ou un rendez-vous | Vendre et encaisser en ligne |
+| **Paiement en ligne** | Non | Possible pour un acompte ou une prestation simple | Oui, au cœur du site |
+| **Contenu à gérer** | Quelques pages stables | Les pages, plus vos créneaux ou vos options de devis | Un catalogue : produits, prix, stocks, photos |
+| **Travail au quotidien** | Faible | Faible : les demandes arrivent toutes prêtes | Important : commandes, livraisons, retours, service client |
+| **Pour qui** | Artisans, professions libérales, commerces de proximité | Prestataires de services, instituts, réparateurs, coachs, traiteurs | Vendeurs de produits à prix fixe, en volume |
+
+## Le site vitrine avec devis en ligne : le compromis des métiers de service
+
+Entre les deux, il existe une formule souvent méconnue : le **site vitrine avec demande de devis en ligne**. Le visiteur ne remplit pas un simple formulaire « Contactez-nous » : il répond à quelques questions guidées (type de travaux, surface, délai, budget, photos) et vous recevez une demande complète, sans avoir à le rappeler pour tout redemander.
+
+Pour un artisan, un traiteur ou une entreprise de nettoyage, c'est souvent plus efficace qu'une boutique : les prestations restent sur-mesure, mais le client fait une partie du travail de qualification. On peut aller plus loin avec une estimation de prix affichée en direct, une [prise de rendez-vous en ligne](/blog/prise-rendez-vous-en-ligne/) ou un devis envoyé automatiquement, comme expliqué dans notre article sur [l'automatisation des devis et des relances](/blog/automatiser-devis-relances-tpe/).
 
 ## Les questions à se poser
 

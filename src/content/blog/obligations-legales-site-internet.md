@@ -1,6 +1,6 @@
 ---
 title: "Mentions légales, RGPD, cookies : ce que la loi impose à votre site"
-seoTitle: "Site internet professionnel : les obligations légales"
+seoTitle: "Site internet pro : obligations légales, RGPD et cookies"
 description: "Mentions légales, politique de confidentialité, bandeau cookies, CGV : les obligations légales d'un site internet professionnel, expliquées simplement."
 publishDate: 2026-11-05
 image: "/images/blog/cover-obligations-legales.webp"

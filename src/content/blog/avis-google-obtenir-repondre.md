@@ -1,6 +1,6 @@
 ---
 title: "Avis Google : comment en obtenir plus et bien y répondre"
-seoTitle: "Avis Google : en obtenir plus et bien y répondre"
+seoTitle: "Avis Google : comment en obtenir plus (et bien répondre)"
 description: "Obtenir plus d'avis Google sans enfreindre les règles, et bien répondre aux avis positifs comme négatifs : la méthode simple pour artisans et commerçants."
 publishDate: 2026-11-12
 image: "/images/blog/cover-avis-google.webp"

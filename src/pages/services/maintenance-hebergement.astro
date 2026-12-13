@@ -40,13 +40,14 @@ const service = serviceSchema({
   name: "Maintenance et hébergement de site internet",
   serviceType: "Maintenance de site web",
   description: "Hébergement, mises à jour, sauvegardes et suivi technique de votre site internet, partout en France, pour qu'il reste rapide, sécurisé et bien référencé dans la durée.",
+  areaServed: [{ "@type": "City", name: "Lyon" }, { "@type": "Country", name: "France" }],
   path: "/services/maintenance-hebergement/",
 });
 ---
 
 <BaseLayout
-  title="Maintenance et hébergement de site internet"
-  description="Hébergement, mises à jour, sauvegardes et suivi technique de votre site internet, partout en France, pour qu'il reste rapide, sécurisé et bien référencé dans la durée."
+  title="Maintenance de site internet à Lyon : hébergement et suivi"
+  description="Maintenance de site internet à Lyon et partout en France : hébergement, mises à jour, sauvegardes et suivi pour un site rapide, sûr et bien référencé."
   path="/services/maintenance-hebergement/"
   jsonLd={[service, schema]}
 >

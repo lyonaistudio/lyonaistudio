@@ -41,6 +41,7 @@ const service = serviceSchema({
   name: "Automatisation et agent IA",
   serviceType: "Automatisation des processus métier",
   description: "Agents IA et automatisations pour TPE, PME et commerces, partout en France : réponses clients, prise de rendez-vous, devis et relances automatiques. Devis gratuit.",
+  areaServed: [{ "@type": "City", name: "Lyon" }, { "@type": "Country", name: "France" }],
   path: "/services/automatisation-ia/",
 });
 
@@ -73,8 +74,8 @@ const examples = [
 ---
 
 <BaseLayout
-  title="Automatisation IA et agent IA pour TPE et PME"
-  description="Agents IA et automatisations pour TPE, PME et commerces, partout en France : réponses clients, prise de rendez-vous, devis et relances automatiques. Devis gratuit."
+  title="Automatisation IA et agent IA à Lyon pour TPE et PME"
+  description="Agence d'automatisation IA à Lyon : agents IA, prise de rendez-vous, devis et relances automatiques pour TPE et PME, à Lyon et partout en France."
   path="/services/automatisation-ia/"
   jsonLd={[service, schema]}
 >
@@ -101,6 +102,11 @@ const examples = [
       sans que vous ayez à intervenir à chaque fois. Combiné à des enchaînements automatiques (ce qu'on appelle des « workflows »)
       professionnels, il peut connecter votre messagerie, votre agenda et vos outils existants
       pour faire circuler l'information automatiquement.
+    </p>
+    <p class="mt-4 leading-relaxed text-paper-dim">
+      Basé à Lyon, Lyon AI Studio met en place ces automatisations pour des TPE, PME, artisans et
+      commerces de la métropole lyonnaise, et à distance partout en France : on part de vos outils
+      actuels, sans tout changer.
     </p>
   </section>
 

@@ -45,13 +45,14 @@ const service = serviceSchema({
   name: "Création de site internet sur-mesure",
   serviceType: "Création de site internet",
   description: "Création de site vitrine sur-mesure pour TPE, PME, commerces et artisans, partout en France : design soigné, optimisé SEO, rapide et parfait sur mobile. Devis gratuit.",
+  areaServed: [{ "@type": "City", name: "Lyon" }, { "@type": "Country", name: "France" }],
   path: "/services/creation-site-internet/",
 });
 ---
 
 <BaseLayout
-  title="Création de site internet sur-mesure pour TPE et PME"
-  description="Création de site vitrine sur-mesure pour TPE, PME, commerces et artisans, partout en France : design soigné, optimisé SEO, rapide et parfait sur mobile. Devis gratuit."
+  title="Création de site internet sur-mesure à Lyon pour TPE et PME"
+  description="Création de site vitrine sur-mesure à Lyon et partout en France pour TPE, artisans et commerces : rapide, optimisé pour Google. Devis gratuit."
   path="/services/creation-site-internet/"
   jsonLd={[service, schema]}
 >
