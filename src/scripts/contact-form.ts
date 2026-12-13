@@ -17,7 +17,9 @@ async function notifyRelay(form: HTMLFormElement): Promise<boolean> {
   const data = new FormData(form);
   const payload: Record<string, string> = {};
   for (const [key, value] of data.entries()) {
-    if (key === "_gotcha" || typeof value !== "string") continue;
+    // _gotcha (champ caché piège à robots) est transmis : le Worker ignore
+    // la demande s'il est rempli.
+    if (typeof value !== "string") continue;
     payload[RELAY_KEY_ALIASES[key] ?? key] = value;
   }
   try {

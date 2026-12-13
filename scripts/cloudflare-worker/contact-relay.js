@@ -83,12 +83,27 @@ export default {
       return new Response("Forbidden", { status: 403 });
     }
 
+    // Taille : un formulaire réel fait quelques Ko ; au-delà, refus sans lire.
+    if (Number(request.headers.get("Content-Length") || 0) > TAILLE_MAX) {
+      return new Response("Payload too large", { status: 413, headers: corsHeaders() });
+    }
+    let brut;
+    try { brut = await request.text(); } catch { return new Response("Bad request", { status: 400, headers: corsHeaders() }); }
+    if (brut.length > TAILLE_MAX) return new Response("Payload too large", { status: 413, headers: corsHeaders() });
+
     let payload;
     try {
-      payload = await request.json();
+      payload = nettoyerPayload(JSON.parse(brut));
     } catch {
-      return new Response("Invalid JSON", { status: 400 });
+      return new Response("Invalid JSON", { status: 400, headers: corsHeaders() });
     }
+
+    // Piège à robots : champ caché _gotcha rempli → on fait semblant d'accepter.
+    if (payload.piege) return new Response(null, { status: 204, headers: corsHeaders() });
+
+    // Limite de débit (par IP et globale) : protège le Sheet, Telegram et la messagerie.
+    const limite = await verifierDebit(env, request.headers.get("CF-Connecting-IP") || "inconnue");
+    if (!limite.ok) return new Response("Too many requests", { status: 429, headers: { ...corsHeaders(), "Retry-After": "3600" } });
 
     try {
       const sa = JSON.parse(env.GOOGLE_SERVICE_ACCOUNT_JSON);
@@ -142,6 +157,52 @@ export default {
     }
   },
 };
+
+// ---- Garde-fous du formulaire public ----
+const TAILLE_MAX = 20000; // octets
+const LONGUEURS = { "Nom": 100, "Prénom": 100, "Email": 200, "TypeEntreprise": 100, "SecteurActivite": 100, "Message": 5000 };
+const MAX_PAR_IP_HEURE = 5;
+const MAX_GLOBAL_HEURE = 30;
+
+// Ne garde que les champs attendus, en texte, tronqués à une longueur raisonnable.
+function nettoyerPayload(p) {
+  if (!p || typeof p !== "object" || Array.isArray(p)) throw new Error("payload");
+  const propre = {};
+  for (const [cle, max] of Object.entries(LONGUEURS)) {
+    const v = p[cle];
+    if (typeof v === "string") propre[cle] = v.trim().slice(0, max);
+  }
+  propre.piege = typeof p._gotcha === "string" && p._gotcha.trim() !== "";
+  return propre;
+}
+
+// Compteurs horaires dans le KV ETAT (cohérence « à terme » : la limite est
+// approximative, mais suffit à empêcher un envoi en masse). Une requête
+// refusée n'écrit rien, pour ne pas épuiser le quota d'écritures du KV.
+async function verifierDebit(env, ip) {
+  if (!env.ETAT) return { ok: true };
+  const heure = Math.floor(Date.now() / 3600000);
+  const cleIp = `debit:ip:${ip}:${heure}`;
+  const cleTout = `debit:tout:${heure}`;
+  const [nIp, nTout] = await Promise.all([env.ETAT.get(cleIp), env.ETAT.get(cleTout)]);
+  const a = Number(nIp || 0), b = Number(nTout || 0);
+  if (a >= MAX_PAR_IP_HEURE || b >= MAX_GLOBAL_HEURE) return { ok: false };
+  await Promise.all([
+    env.ETAT.put(cleIp, String(a + 1), { expirationTtl: 7200 }),
+    env.ETAT.put(cleTout, String(b + 1), { expirationTtl: 7200 }),
+  ]);
+  return { ok: true };
+}
+
+// Un seul accusé de réception par adresse toutes les 24 h : le relais ne peut
+// pas servir à bombarder une adresse de messages venant de contact@.
+async function accuseDejaEnvoye(env, email) {
+  if (!env.ETAT) return false;
+  const cle = `accuse:${email.toLowerCase()}`;
+  if (await env.ETAT.get(cle)) return true;
+  await env.ETAT.put(cle, "1", { expirationTtl: 86400 });
+  return false;
+}
 
 // Ceinture-bretelles en plus de valueInputOption=RAW : neutralise un
 // caractère de tête qu'un humain qui rouvre/retape la cellule dans Sheets
@@ -329,6 +390,7 @@ const AUTO_REPLY_HTML = `<!doctype html>
 async function sendAutoReply(env, email) {
   if (!messageries(env).length) return;
   if (!email || !EMAIL_RE.test(email)) return;
+  if (await accuseDejaEnvoye(env, email)) return;
   await envoyerMail(env, {
     to: { email },
     reply: { email: CONTACT },
