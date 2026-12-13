@@ -17,6 +17,74 @@ export async function getStaticPaths() {
 }
 
 const ARTICLE_FAQ: Record<string, { question: string; answer: string }[]> = {
+  "facture-electronique-tpe": [
+    {
+      question: "Quand la facture électronique devient-elle obligatoire pour une TPE ?",
+      answer:
+        "Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques. L'émission devient obligatoire pour les PME, TPE et micro-entreprises le 1er septembre 2027.",
+    },
+    {
+      question: "Un PDF envoyé par e-mail est-il une facture électronique ?",
+      answer:
+        "Non. Une facture électronique est un fichier structuré (Factur-X, UBL ou CII) transmis par une plateforme agréée. Un simple PDF par e-mail ne suffira plus pour les factures entre professionnels une fois l'obligation applicable.",
+    },
+    {
+      question: "Les micro-entrepreneurs sont-ils concernés ?",
+      answer:
+        "Oui, y compris en franchise de TVA : ils doivent pouvoir recevoir des factures électroniques depuis septembre 2026 et devront en émettre pour leurs clients professionnels à partir de septembre 2027.",
+    },
+  ],
+  "preparer-site-internet-2027": [
+    {
+      question: "Que vérifier en priorité sur son site en fin d'année ?",
+      answer:
+        "Les informations pratiques (horaires, adresse, téléphone), la fiche Google et le formulaire de contact : ce sont les trois points qui font perdre le plus de clients quand ils sont faux ou en panne.",
+    },
+    {
+      question: "Comment savoir si mon site est assez rapide ?",
+      answer:
+        "Ouvrez-le sur votre téléphone en 4G et testez-le avec l'outil gratuit PageSpeed Insights de Google. Au-delà de trois secondes d'affichage, une partie des visiteurs repart.",
+    },
+    {
+      question: "Faut-il refaire son site tous les ans ?",
+      answer:
+        "Non. Un site bien construit et entretenu dure plusieurs années. Une refonte devient utile quand le site est lent, mal adapté au mobile ou trop difficile à modifier.",
+    },
+  ],
+  "maintenance-site-internet": [
+    {
+      question: "Que comprend la maintenance d'un site internet ?",
+      answer:
+        "L'hébergement, le renouvellement du nom de domaine, les mises à jour de sécurité, les sauvegardes, la surveillance du site et, selon la formule, un certain nombre de petites modifications chaque mois.",
+    },
+    {
+      question: "Combien coûte la maintenance d'un site internet ?",
+      answer:
+        "De quelques dizaines à plusieurs centaines d'euros par mois selon la technologie du site et ce qui est inclus. Chez Lyon AI Studio, l'hébergement et la maintenance sont compris dans l'abonnement, à partir de 49 € HT par mois.",
+    },
+    {
+      question: "Un site peut-il se passer de maintenance ?",
+      answer:
+        "Pas longtemps. Sans mises à jour ni sauvegardes, un site ralentit, recule sur Google et devient vulnérable aux piratages, souvent sans que son propriétaire s'en aperçoive.",
+    },
+  ],
+  "automatisation-ia-taches-tpe": [
+    {
+      question: "Quelles tâches automatiser en premier dans une petite entreprise ?",
+      answer:
+        "L'accusé de réception des demandes, les réponses aux questions fréquentes, la prise de rendez-vous, les devis, les relances, les demandes d'avis et la circulation des factures : ce sont celles qui libèrent le plus de temps.",
+    },
+    {
+      question: "Faut-il forcément de l'intelligence artificielle pour automatiser ?",
+      answer:
+        "Non. Beaucoup d'automatisations reposent sur de simples règles (un message envoyé quand un formulaire est rempli). L'IA devient utile pour comprendre un message libre et y répondre.",
+    },
+    {
+      question: "Un agent IA peut-il répondre à mes clients à ma place ?",
+      answer:
+        "Oui, sur les questions courantes, à partir des informations que vous avez validées. Il doit indiquer qu'il s'agit d'un assistant automatique et vous transmettre les demandes qui engagent l'entreprise.",
+    },
+  ],
   "agent-ia-commerce-local": [
     {
       question: "Un agent IA coûte-t-il cher à mettre en place pour un petit commerce ?",
