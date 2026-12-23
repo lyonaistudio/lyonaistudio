@@ -105,6 +105,9 @@ export default {
     const limite = await verifierDebit(env, request.headers.get("CF-Connecting-IP") || "inconnue");
     if (!limite.ok) return new Response("Too many requests", { status: 429, headers: { ...corsHeaders(), "Retry-After": "3600" } });
 
+    // Spam probable : gardé dans le Sheet (rien n'est perdu), signalé, mais sans accusé de réception.
+    const suspect = estSuspect(payload);
+
     try {
       const sa = JSON.parse(env.GOOGLE_SERVICE_ACCOUNT_JSON);
       const token = await getAccessToken(sa);
@@ -124,7 +127,7 @@ export default {
         "",
         sanitizeCell(payload["SecteurActivite"]),
         sanitizeCell(payload["Message"]),
-        "Nouveau",
+        suspect ? "Spam probable" : "Nouveau",
       ];
 
       const res = await fetch(
@@ -143,12 +146,12 @@ export default {
       // Best-effort : une panne Telegram/WhatsApp ne doit jamais faire
       // échouer la réponse — le Sheet (source de vérité) est déjà écrit.
       // allSettled : l'un des deux canaux en panne n'empêche pas l'autre.
-      const text = formatLead(payload);
+      const text = (suspect ? "⚠️ Spam probable (pas d'accusé de réception envoyé)\n\n" : "") + formatLead(payload);
       await Promise.allSettled([
         notifyTelegram(env, text),
         notifyWhatsApp(env, text),
         notifySignal(env, text),
-        sendAutoReply(env, payload["Email"]),
+        suspect ? Promise.resolve() : sendAutoReply(env, payload["Email"]),
       ]);
 
       return new Response(null, { status: res.ok ? 204 : 502, headers: corsHeaders() });
@@ -174,6 +177,22 @@ function nettoyerPayload(p) {
   }
   propre.piege = typeof p._gotcha === "string" && p._gotcha.trim() !== "";
   return propre;
+}
+
+// Spam vu en novembre-décembre 2026 : adresses jetables en .my.id (probox.my.id,
+// lemail.my.id…), prénom.nom + chiffres, message avec lien. On ne jette rien :
+// la demande est seulement marquée et ne reçoit pas d'accusé de réception.
+const DOMAINES_SUSPECTS = /(\.my\.id|\.xyz|\.top|\.click|\.icu)$/i;
+export function estSuspect(p) {
+  const email = String(p["Email"] || "").toLowerCase();
+  const domaine = email.split("@")[1] || "";
+  const message = String(p["Message"] || "");
+  if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(email)) return true;
+  if (DOMAINES_SUSPECTS.test(domaine)) return true;
+  const liens = (message.match(/https?:\/\/|www\./gi) || []).length;
+  if (liens >= 3) return true;
+  if (liens >= 1 && /\d{4,}@/.test(email)) return true;
+  return false;
 }
 
 // Compteurs horaires dans le KV ETAT (cohérence « à terme » : la limite est
