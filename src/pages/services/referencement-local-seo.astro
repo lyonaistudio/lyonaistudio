@@ -30,6 +30,16 @@ const faqItems = [
       "C'est la fiche qui apparaît dans Google Maps et dans le bloc local en haut des résultats de recherche — souvent visible avant même votre site. Une fiche bien renseignée (horaires, photos, catégorie précise) améliore fortement votre visibilité locale.",
   },
   {
+    question: "Comment apparaître dans Google Maps à Lyon ?",
+    answer:
+      "Il faut une fiche Google Business Profile validée, avec la bonne catégorie, une adresse ou une zone d'intervention précise (arrondissements, communes), des horaires à jour, des photos et des avis réguliers. Le site doit reprendre exactement les mêmes informations : cette cohérence aide Google à vous afficher pour les recherches proches.",
+  },
+  {
+    question: "Faut-il une page par quartier ou par commune ?",
+    answer:
+      "Pas systématiquement. Une page par ville n'est utile que si elle apporte un vrai contenu (interventions, délais, exemples) : des pages copiées-collées où seul le nom de la ville change sont ignorées par Google. Les pages par ville sont comprises dans la formule Performance, quand votre activité couvre plusieurs communes de la métropole.",
+  },
+  {
     question: "Puis-je faire mon référencement local moi-même ?",
     answer:
       "En partie, oui — créer sa fiche Google est accessible à tous. Mais l'optimisation technique du site (structure, vitesse, balises) demande des compétences de développement, d'où l'intérêt de l'intégrer dès la <a href=\"/services/creation-site-internet/\" class=\"text-accent underline underline-offset-2\">construction du site</a> plutôt que de la corriger après coup.",
@@ -92,6 +102,38 @@ const service = serviceSchema({
         </li>
       ))}
     </ul>
+
+    <Eyebrow label="RÉFÉRENCEMENT GOOGLE À LYON" class="mt-16" />
+    <h2 class="mt-4 font-display text-2xl font-semibold text-paper sm:text-3xl">
+      À Lyon, on cherche par quartier et par commune
+    </h2>
+    <p class="mt-4 leading-relaxed text-paper-dim">
+      Lyon est une ville de quartiers : vos clients tapent « serrurier Lyon 7 », « restaurant Croix-Rousse »,
+      « kiné Villeurbanne » ou « électricien Caluire ». Google leur montre d'abord les établissements qu'il juge
+      proches et pertinents pour cette zone précise. Être bien placé « à Lyon » en général compte moins que d'être
+      visible dans les quartiers et les communes où vous travaillez vraiment.
+    </p>
+    <ul class="mt-6 space-y-4">
+      {[
+        ["Une zone d'intervention claire", "Arrondissements, quartiers et communes de la métropole (Villeurbanne, Caluire-et-Cuire, Vénissieux, Bron, Écully, Tassin…) sont cités là où c'est utile, sur le site comme sur votre fiche Google, sans bourrage de mots-clés."],
+        ["Des pages par service, et par ville si besoin", "Une page « plomberie » ne répond pas à la même recherche qu'une page « dépannage plomberie Villeurbanne ». Selon votre formule, nous créons les pages qui correspondent aux recherches réelles de votre secteur."],
+        ["Une fiche Google cohérente avec le site", "Même nom, même adresse, même téléphone partout, catégorie précise, horaires à jour, photos récentes : c'est ce que Google vérifie pour vous afficher dans la carte."],
+        ["Des avis qui parlent de votre ville", "Un avis qui mentionne le quartier ou le service rendu aide autant vos futurs clients que votre classement. Nous vous aidons à les demander simplement, et à y répondre."],
+        ["Un suivi chiffré", "Mots-clés suivis (5 en Croissance, 10 en Performance) et rapport régulier : vous voyez sur quelles recherches lyonnaises vous progressez."],
+      ].map(([title, text]) => (
+        <li class="border-l-2 border-accent pl-4">
+          <p class="font-display font-semibold text-paper">{title}</p>
+          <p class="mt-1 text-sm leading-relaxed text-paper-dim">{text}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-6 leading-relaxed text-paper-dim">
+      Vous partez de zéro ? Commencez par les leviers gratuits de notre guide{" "}
+      <a href="/blog/referencement-local-lyon/" class="text-accent underline underline-offset-2">référencement local : les bases avant de payer</a>, puis
+      par <a href="/blog/avis-google-obtenir-repondre/" class="text-accent underline underline-offset-2">obtenir et répondre aux avis Google</a>.
+      Pas encore de site ? Voir la{" "}
+      <a href="/creation-site-internet-lyon/" class="text-accent underline underline-offset-2">création de site internet à Lyon</a>.
+    </p>
 
     <Eyebrow label="POURQUOI ÇA CHANGE LES CHOSES" class="mt-16" />
     <h2 class="mt-4 font-display text-2xl font-semibold text-paper sm:text-3xl">

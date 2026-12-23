@@ -25,6 +25,11 @@ const faqItems = [
       "Une correction est traitée rapidement dès qu'un problème est identifié — formulaire cassé, page qui ne charge plus, lien mort. Les 30 jours suivant une livraison, les corrections liées à la réalisation sont incluses sans frais.",
   },
   {
+    question: "Pouvez-vous reprendre la maintenance d'un site fait par un autre prestataire à Lyon ?",
+    answer:
+      "Oui, après un état des lieux : accès au nom de domaine et à l'hébergement, technologie utilisée, dernières mises à jour. Nous vous disons franchement si le site peut être repris tel quel ou s'il coûterait moins cher de le refaire. Décrivez votre situation sur la page <a href=\"/contact/\" class=\"text-accent underline underline-offset-2\">contact</a>.",
+  },
+  {
     question: "Puis-je faire de petites modifications moi-même sans passer par la maintenance ?",
     answer:
       "Oui, le site est conçu pour que vous puissiez modifier facilement du contenu simple si vous le souhaitez. La maintenance prend le relais pour tout ce qui est technique — mises à jour, sauvegardes, sécurité — pas pour vous enlever la main sur votre contenu.",
@@ -92,6 +97,35 @@ const service = serviceSchema({
         </li>
       ))}
     </ul>
+
+    <Eyebrow label="MAINTENANCE À LYON" class="mt-16" />
+    <h2 class="mt-4 font-display text-2xl font-semibold text-paper sm:text-3xl">
+      Un interlocuteur lyonnais pour votre site, même s'il a été fait ailleurs
+    </h2>
+    <p class="mt-4 leading-relaxed text-paper-dim">
+      Beaucoup d'entreprises de Lyon et de la métropole ont un site dont plus personne ne s'occupe : le
+      prestataire a disparu, les accès sont introuvables, ou personne ne sait où il est hébergé. Nous
+      commençons par un état des lieux honnête : qui détient le nom de domaine, où est hébergé le site, quand
+      il a été mis à jour pour la dernière fois et ce qui risque de casser. Ensuite, nous vous disons s'il vaut
+      mieux le reprendre tel quel ou repartir sur une base saine.
+    </p>
+    <ul class="mt-6 space-y-4">
+      {[
+        ["Récupération des accès", "Nom de domaine, hébergement, e-mails : nous vous aidons à remettre ces accès à votre nom, pour ne plus dépendre d'une seule personne."],
+        ["Échanges simples", "En visio et par e-mail, sans déplacement : vous décrivez la modification, elle est faite. Une réponse sous 48 heures."],
+        ["Tout compris dans l'abonnement", "Pour les sites que nous créons, hébergement, mises à jour, sauvegardes et modifications mensuelles sont inclus dès 49 € HT par mois : pas de facture surprise à chaque changement."],
+      ].map(([title, text]) => (
+        <li class="border-l-2 border-accent pl-4">
+          <p class="font-display font-semibold text-paper">{title}</p>
+          <p class="mt-1 text-sm leading-relaxed text-paper-dim">{text}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-6 leading-relaxed text-paper-dim">
+      Votre site a vraiment vieilli ? Vérifiez les{" "}
+      <a href="/blog/refonte-site-internet-signes/" class="text-accent underline underline-offset-2">signes qu'une refonte s'impose</a>, ou
+      découvrez la <a href="/creation-site-internet-lyon/" class="text-accent underline underline-offset-2">création de site internet à Lyon</a>.
+    </p>
 
     <Eyebrow label="POURQUOI ÇA CHANGE LES CHOSES" class="mt-16" />
     <h2 class="mt-4 font-display text-2xl font-semibold text-paper sm:text-3xl">

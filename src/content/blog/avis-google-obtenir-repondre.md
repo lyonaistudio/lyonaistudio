@@ -1,8 +1,9 @@
 ---
 title: "Avis Google : comment en obtenir plus et bien y répondre"
-seoTitle: "Avis Google : comment en obtenir plus (et bien répondre)"
-description: "Obtenir plus d'avis Google sans enfreindre les règles, et bien répondre aux avis positifs comme négatifs : la méthode simple pour artisans et commerçants."
+seoTitle: "Demander un avis Google : méthode, modèles et réponses"
+description: "Comment demander un avis Google à vos clients : trouver le lien direct, modèles de SMS et d'e-mail, règles à respecter, et bien répondre aux avis positifs comme négatifs."
 publishDate: 2026-11-12
+updatedDate: 2026-12-23
 image: "/images/blog/cover-avis-google.webp"
 imageAlt: "Avis Google laissés par des clients sur la fiche d'une entreprise locale"
 ---
@@ -30,6 +31,30 @@ La raison principale du manque d'avis est simple : on ne les demande pas, ou pas
 **Faites-en une habitude.** Demander à chaque client, pas seulement aux plus enthousiastes. C'est d'ailleurs une obligation : Google interdit de filtrer les clients pour ne solliciter que ceux qui sont contents.
 
 **Automatisez la demande.** Le plus difficile n'est pas de demander, c'est de ne pas oublier en fin de journée. Un message automatique envoyé après chaque prestation règle le problème : c'est le principe de nos [automatisations pour TPE](/services/automatisation-ia/).
+
+## Où trouver le lien pour demander un avis Google
+
+Connecté au compte Google qui gère votre fiche, tapez le nom de votre entreprise dans Google : le panneau de gestion de la fiche s'affiche au-dessus des résultats. Le bouton **Demander des avis** (parfois nommé « Obtenir plus d'avis ») donne un lien court à copier, et souvent un QR code à télécharger.
+
+Gardez ce lien sous la main : dans les notes de votre téléphone, en signature d'e-mail, sur vos factures et sur votre site. Testez-le une fois depuis un autre téléphone pour vérifier qu'il ouvre bien la fenêtre de dépôt d'avis.
+
+## Modèles de messages pour demander un avis
+
+Un bon message est court, personnel et contient le lien. Adaptez ces trois modèles à votre ton et à votre métier.
+
+**Par SMS, juste après la prestation :**
+
+> Bonjour Madame Martin, merci encore pour votre confiance aujourd'hui. Si vous êtes satisfaite, un avis Google nous aiderait beaucoup, cela prend une minute : [votre lien]. Bonne soirée, Julien
+
+**Par e-mail, avec la facture :**
+
+> Bonjour, vous trouverez votre facture en pièce jointe. Votre avis compte pour nous : si vous avez deux minutes, vous pouvez le laisser sur Google ici : [votre lien]. Il aide d'autres clients à nous trouver. Merci et à bientôt.
+
+**Une seule relance, quelques jours plus tard :**
+
+> Bonjour, je me permets un petit rappel : si vous avez été satisfait de notre intervention, votre avis Google nous serait précieux : [votre lien]. Merci !
+
+Une relance, pas plus : au-delà, la demande devient insistante. Et la même demande s'adresse à tous vos clients, sans filtrer ceux qui semblent contents.
 
 ## Ce qu'il ne faut jamais faire
 
