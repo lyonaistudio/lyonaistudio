@@ -1,7 +1,7 @@
 ---
 title: "Préparer son site internet pour 2027 : la checklist en 10 points"
 seoTitle: "Préparer son site internet pour 2027 : checklist en 10 points"
-description: "Contenus, fiche Google, vitesse, mentions légales, sécurité : dix vérifications simples à faire sur votre site avant 2027 pour qu'il continue de vous amener des clients."
+description: "Contenus, fiche Google, vitesse, mentions légales, sécurité : 10 vérifications simples pour que votre site continue de vous amener des clients en 2027."
 publishDate: 2026-12-18
 image: "/images/blog/cover-checklist-2027.webp"
 imageAlt: "Liste de vérifications pour préparer un site internet d'entreprise pour la nouvelle année"

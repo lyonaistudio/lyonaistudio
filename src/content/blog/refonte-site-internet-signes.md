@@ -1,7 +1,7 @@
 ---
 title: "Refonte de site internet : 8 signes qu'il est temps de changer (et comment ne rien perdre)"
 seoTitle: "Refonte de site internet : 8 signes qu'il est temps"
-description: "Site lent, illisible sur mobile, aucune demande de contact : 8 signes qu'une refonte de site internet s'impose, et comment la mener sans perdre votre référencement."
+description: "Site lent, illisible sur mobile, aucun contact : 8 signes qu'une refonte de site s'impose, et comment la mener sans perdre votre référencement."
 publishDate: 2026-09-30
 image: "/images/blog/cover-refonte.webp"
 imageAlt: "Refonte d'un site internet vieillissant vers un site moderne"

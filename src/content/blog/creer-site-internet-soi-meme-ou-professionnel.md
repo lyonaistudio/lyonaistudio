@@ -1,7 +1,7 @@
 ---
 title: "Créer son site internet soi-même ou passer par un professionnel ?"
 seoTitle: "Site internet : le faire soi-même ou passer par un pro ?"
-description: "Wix, Squarespace, WordPress ou professionnel : coût réel, temps passé, visibilité sur Google et entretien. Les bonnes questions pour choisir quand on dirige une TPE."
+description: "Wix, WordPress ou professionnel : coût réel, temps passé, visibilité Google et entretien. Les bonnes questions pour bien choisir quand on dirige une TPE."
 publishDate: 2027-01-22
 image: "/images/blog/cover-soi-meme-ou-pro.webp"
 imageAlt: "Comparaison entre un site internet fait soi-même et un site réalisé par un professionnel"

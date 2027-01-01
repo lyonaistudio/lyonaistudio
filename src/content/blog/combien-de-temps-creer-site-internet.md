@@ -1,7 +1,7 @@
 ---
 title: "Combien de temps faut-il pour créer un site internet ? Les délais réels, étape par étape"
 seoTitle: "Combien de temps pour créer un site internet ?"
-description: "Site vitrine, refonte, site avec réservation : les délais réels de création d'un site internet, étape par étape, et ce qui accélère ou ralentit vraiment un projet."
+description: "Site vitrine, refonte, réservation : les délais réels de création d'un site internet, étape par étape, et ce qui accélère ou ralentit un projet."
 publishDate: 2026-09-30
 image: "/images/blog/cover-duree-site.webp"
 imageAlt: "Calendrier de création d'un site internet, étape par étape"

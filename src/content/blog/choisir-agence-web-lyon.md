@@ -1,7 +1,7 @@
 ---
 title: "Agence web ou freelance à Lyon : comment choisir le bon prestataire pour son site ?"
 seoTitle: "Agence web à Lyon : bien choisir son prestataire"
-description: "Agence, freelance ou petit studio : comment choisir son prestataire de site internet à Lyon. Les critères qui comptent, les signaux d'alerte et les questions à poser."
+description: "Agence, freelance ou petit studio : comment choisir son prestataire de site internet à Lyon. Critères qui comptent, signaux d'alerte et questions à poser."
 publishDate: 2026-10-22
 image: "/images/blog/cover-choisir-prestataire.webp"
 imageAlt: "Rendez-vous de cadrage entre une entreprise lyonnaise et son prestataire de site internet"

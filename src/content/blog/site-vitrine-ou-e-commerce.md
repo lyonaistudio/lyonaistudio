@@ -1,7 +1,7 @@
 ---
 title: "Site vitrine ou site e-commerce : lequel choisir pour votre activité ?"
 seoTitle: "Site vitrine ou site e-commerce (marchand) : que choisir ?"
-description: "Site vitrine, site avec devis en ligne ou site marchand : les vraies différences, ce que chacun demande au quotidien et comment choisir selon votre activité."
+description: "Site vitrine, site avec devis en ligne ou site marchand : les vraies différences, ce que chacun demande au quotidien et comment choisir."
 publishDate: 2026-10-15
 updatedDate: 2026-12-13
 image: "/images/blog/cover-vitrine-ecommerce.webp"

@@ -1,7 +1,7 @@
 ---
 title: "Avis Google : comment en obtenir plus et bien y répondre"
 seoTitle: "Demander un avis Google : méthode, modèles et réponses"
-description: "Comment demander un avis Google à vos clients : trouver le lien direct, modèles de SMS et d'e-mail, règles à respecter, et bien répondre aux avis positifs comme négatifs."
+description: "Demander un avis Google à vos clients : le lien direct, des modèles de SMS et d'e-mail, les règles à respecter, et comment répondre aux avis négatifs."
 publishDate: 2026-11-12
 updatedDate: 2026-12-23
 image: "/images/blog/cover-avis-google.webp"

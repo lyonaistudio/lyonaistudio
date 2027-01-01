@@ -1,7 +1,7 @@
 ---
 title: "Aperçus IA et Mode IA de Google : ce qui change pour les entreprises locales"
 seoTitle: "Aperçus IA de Google : ce qui change pour votre entreprise"
-description: "Depuis juillet 2026, Google répond aux recherches par l'IA en France. Ce que les Aperçus IA et le Mode IA changent pour la visibilité des TPE, et comment s'y adapter."
+description: "Depuis juillet 2026, Google répond par l'IA en France. Ce que les Aperçus IA et le Mode IA changent pour la visibilité des TPE, et comment s'y adapter."
 publishDate: 2026-10-14
 image: "/images/blog/cover-apercus-ia.webp"
 imageAlt: "Résultats de recherche Google avec une réponse générée par l'intelligence artificielle"

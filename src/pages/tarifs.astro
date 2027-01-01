@@ -126,7 +126,7 @@ const options = ["Paiement en ligne (offert en Croissance et Performance)", "Pri
 
 <BaseLayout
   title="Tarifs : site internet dès 49 € HT par mois | Lyon AI Studio"
-  description={`Création de site sur mesure à ${CREATION_SITE} € HT, puis un abonnement dès 49 € HT par mois. Automatisation IA sans site dès ${AUTO_PRIX_MIN} € HT par mois, sans frais de mise en service.`}
+  description={`Création de site sur mesure à ${CREATION_SITE} € HT, puis un abonnement dès 49 € HT par mois. Automatisation IA sans site dès ${AUTO_PRIX_MIN} € HT par mois, sans frais de départ.`}
   path="/tarifs/"
   jsonLd={[schema, offres, offresAuto]}
 >
@@ -144,11 +144,11 @@ const options = ["Paiement en ligne (offert en Croissance et Performance)", "Pri
       <div class="grid grid-cols-2 gap-1.5 rounded-2xl border border-white/10 bg-ink-soft p-1" role="tablist" aria-label="Choisir une offre">
         <button type="button" role="tab" id="tab-site" aria-controls="offre-site" aria-selected="true" data-offre-tab="site" class="offre-tab rounded-xl px-3 py-1.5 text-left transition-colors sm:px-4">
           <span class="block font-display text-sm font-bold">Site internet</span>
-          <span class="block text-xs opacity-80">{euros(CREATION_SITE)} puis dès 49 € HT/mois</span>
+          <span class="block text-xs">{euros(CREATION_SITE)} puis dès 49 € HT/mois</span>
         </button>
         <button type="button" role="tab" id="tab-auto" aria-controls="automatisation" aria-selected="false" tabindex="-1" data-offre-tab="auto" class="offre-tab rounded-xl px-3 py-1.5 text-left transition-colors sm:px-4">
           <span class="block font-display text-sm font-bold">Automatisation IA</span>
-          <span class="block text-xs opacity-80">dès {euros(AUTO_PRIX_MIN)} HT/mois, rien au départ</span>
+          <span class="block text-xs">dès {euros(AUTO_PRIX_MIN)} HT/mois, rien au départ</span>
         </button>
       </div>
     </div>

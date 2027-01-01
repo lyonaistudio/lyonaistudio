@@ -1,7 +1,7 @@
 ---
 title: "Google Ads ou référencement naturel : que choisir pour une TPE ?"
 seoTitle: "Google Ads ou référencement naturel : que choisir ?"
-description: "Publicité Google Ads ou SEO : coût, délai, durée des résultats. Comment une TPE ou un artisan peut combiner les deux sans gaspiller son budget, avec une méthode simple."
+description: "Google Ads ou référencement naturel : coût, délai, durée des résultats. Comment une TPE ou un artisan peut combiner les deux sans gaspiller son budget."
 publishDate: 2027-01-29
 image: "/images/blog/cover-ads-ou-seo.webp"
 imageAlt: "Résultats de recherche Google avec annonces sponsorisées et résultats naturels"
